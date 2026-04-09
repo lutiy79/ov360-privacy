@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — OV360 Chats Counter</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+  h1 { color: #1a1a1a; }
+  h2 { color: #333; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — OV360 Chats Counter</h1>
+<p><strong>Last updated:</strong> April 9, 2026</p>
+
+<h2>1. Overview</h2>
+<p>OV360 Chats Counter ("the Extension") is a Chrome browser extension designed exclusively for operators of the online-visual-360.com platform. This policy explains what data the Extension collects, how it is used, and with whom it is shared.</p>
+
+<h2>2. Data Collected</h2>
+<p>The Extension collects and processes the following data:</p>
+<ul>
+  <li><strong>Operator name and email address</strong> — entered manually by the operator during first use, used to identify the author of shift reports.</li>
+  <li><strong>Operator role</strong> — determined automatically based on email, used to configure the interface.</li>
+  <li><strong>Shift statistics</strong> — counts of closed chats, reassignments, connections, pause durations, student interactions, and surveys. This data is generated locally during the operator's work session.</li>
+  <li><strong>Shift timestamps</strong> — start time of the shift and connection durations.</li>
+</ul>
+
+<h2>3. How Data Is Stored</h2>
+<p>All data is stored exclusively in the browser's <code>localStorage</code> on the operator's own device. No data is stored on any external server operated by the Extension developer.</p>
+
+<h2>4. Data Transmission</h2>
+<p>At the end of a shift, the operator may choose to send a shift report to a Google Sheets spreadsheet via Google Apps Script. This transmission:</p>
+<ul>
+  <li>Is initiated only by an explicit action of the operator (clicking "Завершити зміну").</li>
+  <li>Sends only shift statistics (counts, durations, operator name/email, timestamps).</li>
+  <li>Is sent to a Google Apps Script URL configured by the operator's organization.</li>
+  <li>Is not collected or stored by the Extension developer.</li>
+</ul>
+
+<h2>5. Third-Party Services</h2>
+<p>The Extension interacts only with:</p>
+<ul>
+  <li><strong>online-visual-360.com</strong> — the platform on which the Extension operates.</li>
+  <li><strong>Google Apps Script (script.google.com)</strong> — used solely for sending shift reports when explicitly triggered by the operator.</li>
+</ul>
+<p>No data is shared with any advertising networks, analytics services, or other third parties.</p>
+
+<h2>6. Data Retention</h2>
+<p>Data stored in <code>localStorage</code> remains on the device until the operator resets it or uninstalls the Extension. The Extension developer has no access to this data.</p>
+
+<h2>7. User Rights</h2>
+<p>Operators can clear all stored data at any time by using the reset function within the Extension or by clearing the browser's site data for online-visual-360.com.</p>
+
+<h2>8. Contact</h2>
+<p>For questions about this privacy policy, contact the Extension administrator within your organization.</p>
+
+</body>
+</html>
